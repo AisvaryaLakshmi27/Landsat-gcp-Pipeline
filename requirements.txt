@@ -1,0 +1,7 @@
+# Runtime + dev dependencies for local use. For Dataflow workers the package is shipped via --setup_file.
+apache-beam[gcp]>=2.60.0
+google-genai>=1.0.0
+google-cloud-bigquery>=3.20
+google-cloud-storage>=2.16
+pytest>=8
+ruff>=0.5
