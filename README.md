@@ -1,6 +1,6 @@
 # Landsat Imagery Data Platform on GCP
 
-[![ci](https://github.com/YOUR_USER/landsat-gcp-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/AisvaryaLakshmi27/landsat-gcp-pipeline/actions)
+[![ci](https://github.com/AisvaryaLakshmi27/landsat-gcp-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/AisvaryaLakshmi27/landsat-gcp-pipeline/actions)
 
 A production-style batch data pipeline that ingests the public **Landsat scene index** into Cloud Storage, validates and transforms it with **Apache Beam on Dataflow**, and loads a **star schema in BigQuery** with built-in data-quality tracking, dashboard-ready views, geospatial footprints, and a **Gemini tool-calling agent** that writes data-quality reports.
 
